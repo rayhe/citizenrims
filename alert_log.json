@@ -21129,5 +21129,16 @@
     "distance_mi": 1.95,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-11-28T21:12:57.570051+00:00",
+    "id": "inc-redwoodcity-202611280047",
+    "subject": "[MOSI] Recovered Stolen Vehicle near REGENT CT \u2014 2.9mi from Menlo Oaks (High)",
+    "street": "REGENT CT",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.9,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
