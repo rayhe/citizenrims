@@ -21140,5 +21140,27 @@
     "distance_mi": 2.9,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-11-29T18:44:02.356458+00:00",
+    "id": "case-menlopark-26-2513",
+    "subject": "[MOSI] Sell/transfer/receive/etc access card:intent:fraud - Stolen property (M) near HACKER WY \u2014 1.4mi from Menlo Oaks (Medium)",
+    "street": "HACKER WY",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.4,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-11-29T18:44:02.558332+00:00",
+    "id": "case-smcsheriff-26-09364",
+    "subject": "[MOSI] Vandalism less than $400 (M) near 3RD AV \u2014 2.0mi from Menlo Oaks (Medium)",
+    "street": "3RD AV",
+    "city": "Redwood City",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.0,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
