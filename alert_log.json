@@ -21162,5 +21162,38 @@
     "distance_mi": 2.0,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-11-30T00:51:16.786125+00:00",
+    "id": "inc-redwoodcity-202611290058",
+    "subject": "[MOSI] Grand Theft near STAMBAUGH ST \u2014 2.9mi from Menlo Oaks (Medium)",
+    "street": "STAMBAUGH ST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.89,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-11-30T00:51:16.945197+00:00",
+    "id": "inc-paloalto-202611290071",
+    "subject": "[MOSI] 10851 near LANE 33/COWPER ST \u2014 0.7mi from Menlo Oaks (High)",
+    "street": "LANE 33/COWPER ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 0.71,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-11-30T00:51:17.118412+00:00",
+    "id": "case-menlopark-26-2419",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - Motor vehicle theft (F) near MADERA AV \u2014 0.2mi from Menlo Oaks (Medium)",
+    "street": "MADERA AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.16,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
