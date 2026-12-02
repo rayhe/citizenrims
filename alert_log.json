@@ -21316,5 +21316,82 @@
     "distance_mi": 2.02,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:50.567955+00:00",
+    "id": "inc-menlopark-202612010038",
+    "subject": "[MOSI] Fraud near WILLOW RD \u2014 0.4mi from Menlo Oaks (Medium)",
+    "street": "WILLOW RD",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.45,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:50.703380+00:00",
+    "id": "inc-redwoodcity-202612010055",
+    "subject": "[MOSI] Vandalism near 2ND AV \u2014 2.0mi from Menlo Oaks (Medium)",
+    "street": "2ND AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.99,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:50.853681+00:00",
+    "id": "inc-redwoodcity-202612010089",
+    "subject": "[MOSI] Vandalism near 2ND AV \u2014 2.0mi from Menlo Oaks (Medium)",
+    "street": "2ND AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.99,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:50.970325+00:00",
+    "id": "inc-redwoodcity-202612010243",
+    "subject": "[MOSI] Grand Theft near WOODSIDE RD \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "WOODSIDE RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.82,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:51.141530+00:00",
+    "id": "case-menlopark-26-2524",
+    "subject": "[MOSI] Possess/etc burglary tools (M) near META WAY/BAYFRONT EX \u2014 0.9mi from Menlo Oaks (High)",
+    "street": "META WAY/BAYFRONT EX",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.9,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:51.264067+00:00",
+    "id": "case-smcsheriff-26-08874",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - Motor vehicle theft (F) near 4TH AV \u2014 1.9mi from Menlo Oaks (Medium)",
+    "street": "4TH AV",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 1.93,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-02T08:52:51.400783+00:00",
+    "id": "case-smcsheriff-26-09273",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - Motor vehicle theft (F) near 8TH AV \u2014 1.7mi from Menlo Oaks (Medium)",
+    "street": "8TH AV",
+    "city": "Redwood City",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 1.67,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
