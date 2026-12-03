@@ -21393,5 +21393,71 @@
     "distance_mi": 1.67,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-03T10:48:51.463350+00:00",
+    "id": "inc-menlopark-202612020043",
+    "subject": "[MOSI] Stolen Vehicle near MARSH RD \u2014 1.1mi from Menlo Oaks (High)",
+    "street": "MARSH RD",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.06,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-03T10:48:51.680923+00:00",
+    "id": "inc-menlopark-202612020077",
+    "subject": "[MOSI] Fraud near SHARON PARK DR \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "SHARON PARK DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 2.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-03T10:48:51.920904+00:00",
+    "id": "inc-atherton-202612020008",
+    "subject": "[MOSI] PROPERTY - LOST OR STOLEN near WATKINS AV \u2014 1.0mi from Menlo Oaks (High)",
+    "street": "WATKINS AV",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 1.04,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-03T10:48:52.170081+00:00",
+    "id": "inc-redwoodcity-202612020121",
+    "subject": "[MOSI] Burglary Commercial Report near EAST BAYSHORE RD \u2014 2.8mi from Menlo Oaks (High)",
+    "street": "EAST BAYSHORE RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.8,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-03T10:48:52.485069+00:00",
+    "id": "case-menlopark-26-2533",
+    "subject": "[MOSI] Personate to get money/property [over $400] - False pretenses/swindle/confidence game (F) near SHARON PARK DR \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "SHARON PARK DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 2.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-03T10:48:52.766040+00:00",
+    "id": "case-smcsheriff-26-08912",
+    "subject": "[MOSI] Theft of personal property - All other larceny (M) near COLUMBIA AV \u2014 2.0mi from Menlo Oaks (Medium)",
+    "street": "COLUMBIA AV",
+    "city": "Redwood City",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.01,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
