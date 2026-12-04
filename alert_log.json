@@ -21459,5 +21459,93 @@
     "distance_mi": 2.01,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:43.127690+00:00",
+    "id": "inc-menlopark-202612030028",
+    "subject": "[MOSI] Embezzlement near EL CAMINO REAL \u2014 0.8mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.79,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:43.632185+00:00",
+    "id": "inc-menlopark-202612030067",
+    "subject": "[MOSI] Stolen Vehicle near EL CAMINO REAL \u2014 0.7mi from Menlo Oaks (High)",
+    "street": "EL CAMINO REAL",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.71,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:43.885795+00:00",
+    "id": "inc-menlopark-202612030037",
+    "subject": "[MOSI] Grand Theft near HAMILTON AV \u2014 0.7mi from Menlo Oaks (Medium)",
+    "street": "HAMILTON AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.68,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:44.142476+00:00",
+    "id": "inc-menlopark-202612030038",
+    "subject": "[MOSI] Fraud near LAUREL ST \u2014 0.5mi from Menlo Oaks (Medium)",
+    "street": "LAUREL ST",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.5,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:44.393923+00:00",
+    "id": "inc-menlopark-202612030055",
+    "subject": "[MOSI] Fraud near TRENTON WY \u2014 0.7mi from Menlo Oaks (Medium)",
+    "street": "TRENTON WY",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.66,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:44.715787+00:00",
+    "id": "case-menlopark-26-2539",
+    "subject": "[MOSI] Embezzlement $950+ (F) near EL CAMINO REAL \u2014 0.8mi from Menlo Oaks (High)",
+    "street": "EL CAMINO REAL",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.79,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:44.969537+00:00",
+    "id": "case-smcsheriff-26-09192",
+    "subject": "[MOSI] Commit mail theft - All other larceny (M) near COLUMBIA AV \u2014 2.1mi from Menlo Oaks (Medium)",
+    "street": "COLUMBIA AV",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.06,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T07:16:45.544078+00:00",
+    "id": "case-smcsheriff-26-09291",
+    "subject": "[MOSI] Vandalism ($400 or more) (F) near MIDDLEFIELD RD \u2014 2.0mi from Menlo Oaks (Medium)",
+    "street": "MIDDLEFIELD RD",
+    "city": "Redwood City",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 1.99,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
