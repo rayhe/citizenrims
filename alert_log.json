@@ -21547,5 +21547,49 @@
     "distance_mi": 1.99,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T23:08:50.682508+00:00",
+    "id": "inc-menlopark-202612040037",
+    "subject": "[MOSI] Recovered Stolen Vehicle near BOHANNON DR \u2014 1.1mi from Menlo Oaks (High)",
+    "street": "BOHANNON DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.07,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T23:08:50.841830+00:00",
+    "id": "inc-menlopark-202612040014",
+    "subject": "[MOSI] Burglary near DEL NORTE AV \u2014 0.1mi from Menlo Oaks (High)",
+    "street": "DEL NORTE AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.11,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T23:08:51.045875+00:00",
+    "id": "case-menlopark-26-2542",
+    "subject": "[MOSI] Burglary:first degree (F) near DEL NORTE AV \u2014 0.1mi from Menlo Oaks (High)",
+    "street": "DEL NORTE AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.11,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-04T23:08:51.170286+00:00",
+    "id": "case-redwoodcity-R26-11-0524",
+    "subject": "[MOSI] Make/pass/publish/etc fictitious check/bill/note (M) near EL CAMINO REAL \u2014 3.0mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.95,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
