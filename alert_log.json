@@ -21613,5 +21613,38 @@
     "distance_mi": 1.99,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-05T21:26:45.114321+00:00",
+    "id": "inc-menlopark-202612050016",
+    "subject": "[MOSI] Auto Burglary near SHARON PARK DR \u2014 2.8mi from Menlo Oaks (High)",
+    "street": "SHARON PARK DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 2.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-05T21:26:45.302209+00:00",
+    "id": "inc-atherton-202612050037",
+    "subject": "[MOSI] BURGLARY - RESIDENTIAL/COMMERCIAL near BARRY LN \u2014 2.0mi from Menlo Oaks (High)",
+    "street": "BARRY LN",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 1.95,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-05T21:26:45.550999+00:00",
+    "id": "case-menlopark-26-2548",
+    "subject": "[MOSI] Burglary:first degree - From motor vehicle (F) near SHARON PARK DR \u2014 2.8mi from Menlo Oaks (High)",
+    "street": "SHARON PARK DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 2.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
