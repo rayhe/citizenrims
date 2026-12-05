@@ -21602,5 +21602,16 @@
     "distance_mi": 1.07,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-05T13:29:33.572976+00:00",
+    "id": "inc-redwoodcity-202612050001",
+    "subject": "[MOSI] Recovered Stolen Vehicle near ROLISON RD \u2014 2.0mi from Menlo Oaks (High)",
+    "street": "ROLISON RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.99,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
