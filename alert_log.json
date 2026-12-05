@@ -21591,5 +21591,16 @@
     "distance_mi": 2.95,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-05T04:17:56.847961+00:00",
+    "id": "case-menlopark-26-2545",
+    "subject": "[MOSI] Recovered Outside Stolen Vehicle near BOHANNON DR \u2014 1.1mi from Menlo Oaks (High)",
+    "street": "BOHANNON DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.07,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
