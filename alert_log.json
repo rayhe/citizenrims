@@ -21668,5 +21668,49 @@
     "distance_mi": 0.64,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-07T23:11:18.994807+00:00",
+    "id": "inc-menlopark-202612070025",
+    "subject": "[MOSI] Fraud near TRENTON WY \u2014 0.7mi from Menlo Oaks (Medium)",
+    "street": "TRENTON WY",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.67,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-07T23:11:19.216489+00:00",
+    "id": "case-menlopark-26-2561",
+    "subject": "[MOSI] Theft of personal property - All other larceny (M) near SEVIER AV \u2014 0.2mi from Menlo Oaks (High)",
+    "street": "SEVIER AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.19,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-07T23:11:19.432561+00:00",
+    "id": "case-menlopark-26-2562",
+    "subject": "[MOSI] Get credit/etc others id - Impersonation (F) near TRENTON WY \u2014 0.7mi from Menlo Oaks (Medium)",
+    "street": "TRENTON WY",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.67,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-07T23:11:19.605566+00:00",
+    "id": "case-smcsheriff-26-09488",
+    "subject": "[MOSI] Acquire/possess personal id info w/intent defraud w/pr - False pretenses/swindle/confidence game (F) near LINDEN ST \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "LINDEN ST",
+    "city": "Redwood City",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.75,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
