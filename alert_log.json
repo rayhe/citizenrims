@@ -21657,5 +21657,16 @@
     "distance_mi": 2.8,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-07T00:56:26.393790+00:00",
+    "id": "case-menlopark-26-2556",
+    "subject": "[MOSI] Theft by use of access card information - Credit card/atm (M) near ALMA ST \u2014 0.6mi from Menlo Oaks (Medium)",
+    "street": "ALMA ST",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.64,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
