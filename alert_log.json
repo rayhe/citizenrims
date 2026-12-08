@@ -21734,5 +21734,27 @@
     "distance_mi": 2.47,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-08T20:26:48.724369+00:00",
+    "id": "inc-redwoodcity-202612080039",
+    "subject": "[MOSI] Burglary-Vehicle Report near WAYNE COURT EAST \u2014 1.2mi from Menlo Oaks (High)",
+    "street": "WAYNE COURT EAST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.18,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-08T20:26:48.988395+00:00",
+    "id": "case-menlopark-26-2570",
+    "subject": "[MOSI] Grand theft:money/labor/property - Motor vehicle theft (F) near SEVIER AV \u2014 0.2mi from Menlo Oaks (High)",
+    "street": "SEVIER AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.19,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
