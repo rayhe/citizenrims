@@ -21756,5 +21756,49 @@
     "distance_mi": 0.19,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T04:57:57.357743+00:00",
+    "id": "inc-menlopark-202612080066",
+    "subject": "[MOSI] Vandalism near OBRIEN DR \u2014 0.9mi from Menlo Oaks (Medium)",
+    "street": "OBRIEN DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.93,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T04:57:57.481076+00:00",
+    "id": "inc-atherton-202612080053",
+    "subject": "[MOSI] FRAUD / FALSE PERSONATION near EL CAMINO REAL \u2014 0.9mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 0.94,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T04:57:57.614340+00:00",
+    "id": "inc-atherton-202612080049",
+    "subject": "[MOSI] ID THEFT near MAC BAIN AV \u2014 1.4mi from Menlo Oaks (Medium)",
+    "street": "MAC BAIN AV",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 1.35,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T04:57:57.805050+00:00",
+    "id": "case-menlopark-26-2574",
+    "subject": "[MOSI] Personate to get money/property [over $400] - False pretenses/swindle/confidence game (F) near MENLO AV \u2014 0.9mi from Menlo Oaks (Medium)",
+    "street": "MENLO AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
