@@ -21800,5 +21800,49 @@
     "distance_mi": 0.85,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T18:44:31.167509+00:00",
+    "id": "inc-menlopark-202612080037",
+    "subject": "[MOSI] Fraud near MENLO AV \u2014 0.9mi from Menlo Oaks (Medium)",
+    "street": "MENLO AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T18:44:31.497758+00:00",
+    "id": "inc-menlopark-202612090017",
+    "subject": "[MOSI] Embezzlement near META WAY \u2014 0.9mi from Menlo Oaks (Medium)",
+    "street": "META WAY",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.91,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T18:44:31.834405+00:00",
+    "id": "case-menlopark-26-2581",
+    "subject": "[MOSI] Theft of personal property - From motor vehicle (M) near EL CAMINO REAL \u2014 0.7mi from Menlo Oaks (High)",
+    "street": "EL CAMINO REAL",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.74,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-09T18:44:32.152471+00:00",
+    "id": "case-smcsheriff-26-09538",
+    "subject": "[MOSI] Vandalism:deface property (F) near CURTIS AV \u2014 2.2mi from Menlo Oaks (Medium)",
+    "street": "CURTIS AV",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.21,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
