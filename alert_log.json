@@ -21844,5 +21844,27 @@
     "distance_mi": 2.21,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-10T07:55:37.841742+00:00",
+    "id": "inc-menlopark-202612090013",
+    "subject": "[MOSI] Grand Theft near UNIVERSITY AV \u2014 1.4mi from Menlo Oaks (Medium)",
+    "street": "UNIVERSITY AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.39,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-10T07:55:38.103062+00:00",
+    "id": "inc-atherton-202612090046",
+    "subject": "[MOSI] VANDALISM near SELBY LN \u2014 2.2mi from Menlo Oaks (Medium)",
+    "street": "SELBY LN",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 2.2,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
