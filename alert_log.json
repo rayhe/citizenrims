@@ -21866,5 +21866,16 @@
     "distance_mi": 2.2,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-11T16:18:14.379342+00:00",
+    "id": "case-menlopark-26-2597",
+    "subject": "[MOSI] Take vehicle without owners consent - All other larceny (M) near EL CAMINO REAL \u2014 0.7mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.71,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
