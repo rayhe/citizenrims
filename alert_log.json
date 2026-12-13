@@ -21921,5 +21921,27 @@
     "distance_mi": 0.89,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-13T00:13:41.177956+00:00",
+    "id": "inc-menlopark-202612120038",
+    "subject": "[MOSI] Suspicious Person near VAN BUREN RD \u2014 0.1mi from Menlo Oaks (High)",
+    "street": "VAN BUREN RD",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.15,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-13T00:13:41.368451+00:00",
+    "id": "inc-atherton-202612120015",
+    "subject": "[MOSI] FRAUD / FALSE PERSONATION near REDWOOD WY \u2014 1.5mi from Menlo Oaks (Medium)",
+    "street": "REDWOOD WY",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 1.54,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
