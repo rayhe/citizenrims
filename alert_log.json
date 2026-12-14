@@ -21976,5 +21976,71 @@
     "distance_mi": 0.57,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-14T21:29:00.781961+00:00",
+    "id": "inc-menlopark-202612140009",
+    "subject": "[MOSI] Burglary near ADAMS CT \u2014 1.2mi from Menlo Oaks (High)",
+    "street": "ADAMS CT",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.17,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-14T21:29:01.027664+00:00",
+    "id": "inc-atherton-202612140007",
+    "subject": "[MOSI] BURGLARY - RESIDENTIAL/COMMERCIAL near MIDDLEFIELD RD \u2014 0.2mi from Menlo Oaks (High)",
+    "street": "MIDDLEFIELD RD",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 0.2,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-14T21:29:01.243733+00:00",
+    "id": "inc-redwoodcity-202612140052",
+    "subject": "[MOSI] Burglary -Residential Report near EAST BAYSHORE RD \u2014 2.5mi from Menlo Oaks (High)",
+    "street": "EAST BAYSHORE RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.49,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-14T21:29:01.448625+00:00",
+    "id": "inc-paloalto-202612130300",
+    "subject": "[MOSI] 594 near WAVERLEY ST/COWPER ST \u2014 2.3mi from Menlo Oaks (Medium)",
+    "street": "WAVERLEY ST/COWPER ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 2.26,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-14T21:29:01.725548+00:00",
+    "id": "case-menlopark-26-2613",
+    "subject": "[MOSI] Theft of personal property - All other larceny (M) near EL CAMINO REAL SUITE 175 \u2014 0.8mi from Menlo Oaks (High)",
+    "street": "EL CAMINO REAL SUITE 175",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.78,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-14T21:29:02.133180+00:00",
+    "id": "case-atherton-26-461",
+    "subject": "[MOSI] Get credit/etc others id - Impersonation (F) near MAC BAIN AV \u2014 1.4mi from Menlo Oaks (Medium)",
+    "street": "MAC BAIN AV",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 1.35,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
