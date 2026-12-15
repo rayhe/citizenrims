@@ -22042,5 +22042,93 @@
     "distance_mi": 1.35,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:44.843037+00:00",
+    "id": "inc-redwoodcity-202612140118",
+    "subject": "[MOSI] Burglary Commercial Report near 10TH AV \u2014 1.5mi from Menlo Oaks (High)",
+    "street": "10TH AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.53,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:45.229869+00:00",
+    "id": "inc-redwoodcity-202612140108",
+    "subject": "[MOSI] Grand Theft near WOODSIDE RD \u2014 2.9mi from Menlo Oaks (Medium)",
+    "street": "WOODSIDE RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:45.533011+00:00",
+    "id": "inc-paloalto-202612140324",
+    "subject": "[MOSI] 459A near WAVERLEY ST/COWPER ST \u2014 1.1mi from Menlo Oaks (High)",
+    "street": "WAVERLEY ST/COWPER ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.13,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:45.794015+00:00",
+    "id": "inc-paloalto-202612140326",
+    "subject": "[MOSI] 459A near WAVERLEY ST/COWPER ST \u2014 1.1mi from Menlo Oaks (High)",
+    "street": "WAVERLEY ST/COWPER ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.12,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:46.081475+00:00",
+    "id": "inc-paloalto-202612140340",
+    "subject": "[MOSI] 459A near HOMER AVE/CHANNING AVE \u2014 1.4mi from Menlo Oaks (High)",
+    "street": "HOMER AVE/CHANNING AVE",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.37,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:46.337115+00:00",
+    "id": "inc-paloalto-202612150020",
+    "subject": "[MOSI] 459A near UNIVERSITY AVE/HAMILTON AVE \u2014 1.0mi from Menlo Oaks (High)",
+    "street": "UNIVERSITY AVE/HAMILTON AVE",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.04,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:46.712561+00:00",
+    "id": "case-menlopark-26-2618",
+    "subject": "[MOSI] Burglary:second degree - All other larceny (F) near THERESA CT \u2014 0.8mi from Menlo Oaks (High)",
+    "street": "THERESA CT",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.77,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-15T15:36:47.017105+00:00",
+    "id": "case-smcsheriff-26-09634",
+    "subject": "[MOSI] Vandalism:deface property (F) near MIDDLEFIELD RD \u2014 2.3mi from Menlo Oaks (Medium)",
+    "street": "MIDDLEFIELD RD",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.29,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
