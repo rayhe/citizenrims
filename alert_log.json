@@ -22130,5 +22130,137 @@
     "distance_mi": 2.29,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:45.585052+00:00",
+    "id": "inc-menlopark-202612150043",
+    "subject": "[MOSI] Vehicle Tampering near ALMA ST \u2014 0.6mi from Menlo Oaks (Medium)",
+    "street": "ALMA ST",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.64,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:46.067225+00:00",
+    "id": "inc-menlopark-202612150041",
+    "subject": "[MOSI] Vandalism near EL CAMINO REAL \u2014 0.8mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.75,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:46.677593+00:00",
+    "id": "inc-redwoodcity-202612150016",
+    "subject": "[MOSI] Stolen Vehicle near PAGE ST \u2014 1.8mi from Menlo Oaks (High)",
+    "street": "PAGE ST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.8,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:47.239391+00:00",
+    "id": "inc-redwoodcity-202612150128",
+    "subject": "[MOSI] Stolen Vehicle near SCOTT AV \u2014 2.5mi from Menlo Oaks (High)",
+    "street": "SCOTT AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.47,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:47.469554+00:00",
+    "id": "inc-redwoodcity-202612150223",
+    "subject": "[MOSI] Grand Theft near WOODSIDE RD \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "WOODSIDE RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.84,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:47.688114+00:00",
+    "id": "inc-paloalto-202612150118",
+    "subject": "[MOSI] 487 near GENG RD/FABER PL \u2014 2.7mi from Menlo Oaks (Medium)",
+    "street": "GENG RD/FABER PL",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 2.69,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:47.956745+00:00",
+    "id": "case-menlopark-26-2620",
+    "subject": "[MOSI] Theft of personal property - From building (M) near ROBLE AVE \u2014 0.9mi from Menlo Oaks (High)",
+    "street": "ROBLE AVE",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.94,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:48.195972+00:00",
+    "id": "case-atherton-26-470",
+    "subject": "[MOSI] Burglary:second degree - From building (F) near MIDDLEFIELD RD \u2014 0.2mi from Menlo Oaks (High)",
+    "street": "MIDDLEFIELD RD",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 0.2,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:48.397396+00:00",
+    "id": "case-smcsheriff-26-09380",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - Motor vehicle theft (F) near MIDDLEFIELD RD \u2014 2.3mi from Menlo Oaks (Medium)",
+    "street": "MIDDLEFIELD RD",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.31,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:48.573698+00:00",
+    "id": "case-redwoodcity-R26-12-0040",
+    "subject": "[MOSI] Obtain money/etc by false pretenses (M) near DODGE DR \u2014 1.7mi from Menlo Oaks (Medium)",
+    "street": "DODGE DR",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.67,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:48.745208+00:00",
+    "id": "case-redwoodcity-R26-12-0194",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - Motor vehicle theft (F) near EL CAMINO REAL \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.82,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-16T07:27:48.918291+00:00",
+    "id": "case-redwoodcity-R26-12-0195",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - All other larceny (F) near EL CAMINO REAL \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.82,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
