@@ -22350,5 +22350,38 @@
     "distance_mi": 2.75,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-17T05:50:17.526113+00:00",
+    "id": "inc-redwoodcity-202612160176",
+    "subject": "[MOSI] Stolen Vehicle near 10TH AV \u2014 1.5mi from Menlo Oaks (High)",
+    "street": "10TH AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.52,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-17T05:50:17.795040+00:00",
+    "id": "inc-redwoodcity-202612160153",
+    "subject": "[MOSI] Stolen Vehicle near SCOTT AV \u2014 2.5mi from Menlo Oaks (High)",
+    "street": "SCOTT AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.47,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-17T05:50:18.013339+00:00",
+    "id": "inc-redwoodcity-202612160145",
+    "subject": "[MOSI] Vandalism near WHITEHALL LN \u2014 2.6mi from Menlo Oaks (Medium)",
+    "street": "WHITEHALL LN",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.57,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
