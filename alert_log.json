@@ -22383,5 +22383,27 @@
     "distance_mi": 2.57,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-17T11:57:14.182311+00:00",
+    "id": "inc-redwoodcity-202612160224",
+    "subject": "[MOSI] Vandalism near HUDSON ST \u2014 3.0mi from Menlo Oaks (Medium)",
+    "street": "HUDSON ST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.98,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-17T11:57:14.408717+00:00",
+    "id": "case-menlopark-26-2630",
+    "subject": "[MOSI] Display on vehicle/present to officer unlawful registration (M) near BAYFRONT EX/UNIVERSITY AV \u2014 1.5mi from Menlo Oaks (Medium)",
+    "street": "BAYFRONT EX/UNIVERSITY AV",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 1.54,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
