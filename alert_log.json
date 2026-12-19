@@ -22548,5 +22548,16 @@
     "distance_mi": 0.32,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-19T00:56:14.432620+00:00",
+    "id": "case-menlopark-26-2635",
+    "subject": "[MOSI] Grand theft:money/labor/property - From motor vehicle (F) near WILLOW RD \u2014 0.3mi from Menlo Oaks (High)",
+    "street": "WILLOW RD",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 0.32,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
