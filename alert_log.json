@@ -22581,5 +22581,16 @@
     "distance_mi": 0.78,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-19T22:33:53.829168+00:00",
+    "id": "inc-redwoodcity-202612190062",
+    "subject": "[MOSI] Forgery near MADRONE ST \u2014 2.8mi from Menlo Oaks (Medium)",
+    "street": "MADRONE ST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.76,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
