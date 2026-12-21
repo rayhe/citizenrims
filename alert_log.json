@@ -22614,5 +22614,16 @@
     "distance_mi": 2.21,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-21T10:42:04.264188+00:00",
+    "id": "case-smcsheriff-26-09435",
+    "subject": "[MOSI] Tamper with vehicle - Destruction/damage/vandalism of property (M) near MARLBOROUGH AV \u2014 2.3mi from Menlo Oaks (Medium)",
+    "street": "MARLBOROUGH AV",
+    "city": "Redwood City",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 2.26,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
