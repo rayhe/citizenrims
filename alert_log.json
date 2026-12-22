@@ -22724,5 +22724,16 @@
     "distance_mi": 2.45,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-22T16:12:28.259885+00:00",
+    "id": "case-menlopark-26-2654",
+    "subject": "[MOSI] Burglary:first degree - From motor vehicle (F) near SHARON PARK DR \u2014 3.0mi from Menlo Oaks (High)",
+    "street": "SHARON PARK DR",
+    "city": "Menlo Park",
+    "agency": "Menlo Park Police Department",
+    "distance_mi": 2.96,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
