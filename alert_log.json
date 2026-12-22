@@ -22713,5 +22713,16 @@
     "distance_mi": 0.98,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-22T08:42:43.381024+00:00",
+    "id": "inc-atherton-202612210064",
+    "subject": "[MOSI] FRAUD / FALSE PERSONATION near LINDA VISTA AV \u2014 2.5mi from Menlo Oaks (Medium)",
+    "street": "LINDA VISTA AV",
+    "city": "ATHERTON",
+    "agency": "Atherton Police Department",
+    "distance_mi": 2.45,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
