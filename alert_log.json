@@ -22911,5 +22911,38 @@
     "distance_mi": 2.32,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-24T20:18:28.442730+00:00",
+    "id": "inc-redwoodcity-202612240038",
+    "subject": "[MOSI] Stolen Vehicle near PAGE ST \u2014 1.3mi from Menlo Oaks (High)",
+    "street": "PAGE ST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.3,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-24T20:18:28.721890+00:00",
+    "id": "inc-redwoodcity-202612240019",
+    "subject": "[MOSI] Stolen Vehicle near ROLISON RD \u2014 1.3mi from Menlo Oaks (High)",
+    "street": "ROLISON RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.26,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-24T20:18:28.899707+00:00",
+    "id": "inc-paloalto-202612240067",
+    "subject": "[MOSI] 487 near UNIVERSITY AVE/HAMILTON AVE \u2014 1.2mi from Menlo Oaks (Medium)",
+    "street": "UNIVERSITY AVE/HAMILTON AVE",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.18,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
