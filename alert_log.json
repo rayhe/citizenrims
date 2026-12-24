@@ -22900,5 +22900,16 @@
     "distance_mi": 1.78,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-24T14:47:11.762546+00:00",
+    "id": "inc-redwoodcity-202612230201",
+    "subject": "[MOSI] Recovered Stolen Vehicle near SAN MATEO AV \u2014 2.3mi from Menlo Oaks (High)",
+    "street": "SAN MATEO AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.32,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
