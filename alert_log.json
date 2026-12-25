@@ -22944,5 +22944,16 @@
     "distance_mi": 1.18,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-25T14:16:14.450305+00:00",
+    "id": "inc-paloalto-202612240268",
+    "subject": "[MOSI] 487 near UNIVERSITY AVE/LASUEN EXT \u2014 1.3mi from Menlo Oaks (Medium)",
+    "street": "UNIVERSITY AVE/LASUEN EXT",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.3,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
