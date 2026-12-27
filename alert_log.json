@@ -23010,5 +23010,16 @@
     "distance_mi": 0.54,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-27T09:46:56.542330+00:00",
+    "id": "inc-redwoodcity-202612260151",
+    "subject": "[MOSI] Burglary Commercial Report near EAST BAYSHORE RD \u2014 2.8mi from Menlo Oaks (High)",
+    "street": "EAST BAYSHORE RD",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.8,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
