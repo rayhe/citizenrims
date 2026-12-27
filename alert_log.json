@@ -23021,5 +23021,16 @@
     "distance_mi": 2.8,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-27T16:40:54.537273+00:00",
+    "id": "inc-paloalto-202612270035",
+    "subject": "[MOSI] 459C near RAMONA ST/BRYANT ST \u2014 1.1mi from Menlo Oaks (High)",
+    "street": "RAMONA ST/BRYANT ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 1.1,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
