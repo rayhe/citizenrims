@@ -23032,5 +23032,27 @@
     "distance_mi": 1.1,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-27T21:01:22.281470+00:00",
+    "id": "case-smcsheriff-26-09760",
+    "subject": "[MOSI] Burglary:first degree (F) near ARLINGTON WY \u2014 0.0mi from Menlo Oaks (High)",
+    "street": "ARLINGTON WY",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 0.0,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-27T21:01:22.502362+00:00",
+    "id": "case-smcsheriff-26-09873",
+    "subject": "[MOSI] Burglary:second degree - From motor vehicle (F) near FAIR OAKS AV \u2014 1.8mi from Menlo Oaks (High)",
+    "street": "FAIR OAKS AV",
+    "city": "San Mateo County - Unincorporated",
+    "agency": "San Mateo County Sheriff's Office",
+    "distance_mi": 1.85,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
