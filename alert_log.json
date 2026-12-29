@@ -23120,5 +23120,16 @@
     "distance_mi": 1.83,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-29T08:52:26.132321+00:00",
+    "id": "inc-paloalto-202612280205",
+    "subject": "[MOSI] IDTHE near BRYANT ST/WAVERLEY ST \u2014 2.2mi from Menlo Oaks (Medium)",
+    "street": "BRYANT ST/WAVERLEY ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 2.18,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
