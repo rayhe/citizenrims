@@ -23153,5 +23153,16 @@
     "distance_mi": 1.67,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-30T22:59:48.822159+00:00",
+    "id": "case-redwoodcity-R26-12-0406",
+    "subject": "[MOSI] Take vehicle w/o owners consent/vehicle theft - Motor vehicle theft (F) near PAGE ST \u2014 1.3mi from Menlo Oaks (Medium)",
+    "street": "PAGE ST",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.3,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
