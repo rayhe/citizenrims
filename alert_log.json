@@ -23142,5 +23142,16 @@
     "distance_mi": 1.25,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-30T17:51:36.098963+00:00",
+    "id": "inc-redwoodcity-202612300026",
+    "subject": "[MOSI] Vandalism near DODGE DR \u2014 1.7mi from Menlo Oaks (Medium)",
+    "street": "DODGE DR",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 1.67,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
