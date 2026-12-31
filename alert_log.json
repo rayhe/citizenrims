@@ -23175,5 +23175,16 @@
     "distance_mi": 2.45,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2026-12-31T18:57:52.177042+00:00",
+    "id": "inc-redwoodcity-202612310024",
+    "subject": "[MOSI] Stolen Vehicle near POPLAR AV \u2014 2.9mi from Menlo Oaks (High)",
+    "street": "POPLAR AV",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.9,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
