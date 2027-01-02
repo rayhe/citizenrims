@@ -23241,5 +23241,27 @@
     "distance_mi": 0.0,
     "status": "failed",
     "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2027-01-02T09:17:55.237665+00:00",
+    "id": "inc-redwoodcity-202701010168",
+    "subject": "[MOSI] Grand Theft near EL CAMINO REAL \u2014 2.7mi from Menlo Oaks (Medium)",
+    "street": "EL CAMINO REAL",
+    "city": "Redwood City",
+    "agency": "Redwood City Police Department",
+    "distance_mi": 2.7,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
+  },
+  {
+    "timestamp": "2027-01-02T09:17:55.519293+00:00",
+    "id": "inc-paloalto-202701010253",
+    "subject": "[MOSI] 594 near CORNELL ST/PRINCETON ST \u2014 2.7mi from Menlo Oaks (Medium)",
+    "street": "CORNELL ST/PRINCETON ST",
+    "city": "Palo Alto",
+    "agency": "Palo Alto Police Department",
+    "distance_mi": 2.69,
+    "status": "failed",
+    "error": "Connection unexpectedly closed"
   }
 ]
